@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
-const ARTICLE_API = "http://localhost:5000/articles";
-const DEST_API = "http://localhost:5000/destinations";
+const ARTICLE_API = "https://travel-project-bvtf.onrender.com/articles";
+const DEST_API = "https://travel-project-bvtf.onrender.com/destinations";
 
 export default function App() {
   const [activeTab, setActiveTab] = useState("articles");
